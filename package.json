@@ -19,7 +19,7 @@
     "@paddleocr/paddleocr-js": "0.4.2",
     "@peculiar/x509": "1.14.3",
     "@postlight/parser": "2.2.3",
-    "@webrecorder/wabac": "2.27.3",
+    "@webrecorder/wabac": "2.27.4",
     "@zip.js/zip.js": "2.23.0",
     "buffer": "^6.0.3",
     "client-zip": "^2.5.1",

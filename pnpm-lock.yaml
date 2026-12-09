@@ -8,12 +8,12 @@ overrides:
   tsyringe>tslib: 2.8.1
 
 patchedDependencies:
-  '@webrecorder/wabac@2.27.3':
-    hash: 5c55b980171ac7ee2f078b8bc2b6b6bbbe6a8edfdc7c9fe776d603c1c7f66981
-    path: patches/@webrecorder__wabac@2.27.3.patch
-  '@webrecorder/wombat@3.10.8':
-    hash: 5534f621b95f8a108862d35f729453097c098e4e8e74bde4c4c979e842c5332b
-    path: patches/@webrecorder__wombat@3.10.8.patch
+  '@webrecorder/wabac@2.27.4':
+    hash: e3d504e78b1fb67b3dc8e90d05cc5df43446c2e9df14ab10d1e7fcd253d9d38f
+    path: patches/@webrecorder__wabac@2.27.4.patch
+  '@webrecorder/wombat@3.11.0':
+    hash: 126241918d1464ff338e947f9553e77423c46172d3592f9f437b9ffe6796f50f
+    path: patches/@webrecorder__wombat@3.11.0.patch
   officeparser@8.1.0:
     hash: 8d328ed82d024c5e73507e85617e2911c03735b1980ce006264f94b10f442903
     path: patches/officeparser@8.1.0.patch
@@ -47,8 +47,8 @@ importers:
         specifier: 2.2.3
         version: 2.2.3
       '@webrecorder/wabac':
-        specifier: 2.27.3
-        version: 2.27.3(patch_hash=5c55b980171ac7ee2f078b8bc2b6b6bbbe6a8edfdc7c9fe776d603c1c7f66981)
+        specifier: 2.27.4
+        version: 2.27.4(patch_hash=e3d504e78b1fb67b3dc8e90d05cc5df43446c2e9df14ab10d1e7fcd253d9d38f)
       '@zip.js/zip.js':
         specifier: 2.23.0
         version: 2.23.0
@@ -595,6 +595,9 @@ packages:
     resolution: {integrity: sha512-V+qptzsGnPMFxEbhwc6eDNMe5eDrfiBIp8qGpuRjAVIX4Kn2zxvwQ1Xco6Fwe+3tYIe3iLW8LM9D+SvjyJhqbQ==}
     engines: {node: '>= 10'}
 
+  '@nodable/entities@3.1.0':
+    resolution: {integrity: sha512-LsS/DjHr+uDM647Gru/cA8+J3a3HfhttwCKLyuoyN7yXTFCxKBtSgMQBvrW9yNPa2/zDRUNuGPaH5QUFoa4arQ==}
+
   '@oxc-project/types@0.152.0':
     resolution: {integrity: sha512-oM/5rLBm2tPkg0iBgkH/FOeR3PCDpY19GTgAZjMFM8h9WI9VW7cLgzp6nwtarYKmovavIQZ+Fe/RKX/8C8O/Rw==}
 
@@ -921,11 +924,11 @@ packages:
     resolution: {integrity: sha512-1Dsv5dtWOq0LP1G37O46FQFA2tKAZON5UMe6dFPxT7JvPhEx8QIXcFQxan8+hHI3fX6aomFRFrUBJNgRYQDSXA==}
     engines: {node: '>=8', npm: '>=5'}
 
-  '@webrecorder/wabac@2.27.3':
-    resolution: {integrity: sha512-i00+HSdwOdHRPeJU8g3LMOAHT4J+yX+dJdTEboTiI9YjWY5jYxUGqOgDuZ3xmPBzGAfYjfwoFTIaCB9lUBuNhA==}
+  '@webrecorder/wabac@2.27.4':
+    resolution: {integrity: sha512-UQwVQGq+SKeCG3FPY9p2qyeTwBSSG7K4uXySuYwOX1QElLSIPpezbm4QtM3j9mu1LrMbmcDSoDKKUs3bSjo9wA==}
 
-  '@webrecorder/wombat@3.10.8':
-    resolution: {integrity: sha512-PhbCRlMNQHY6hn0QlIW9QxQpkV07A+gFJn9zyOY+DckYQk7IXJshJicFveq1JlfwBZGdYPGQ+bk5/Cc4DwKcng==}
+  '@webrecorder/wombat@3.11.0':
+    resolution: {integrity: sha512-Yd1nWNyxASZ5WYMUE9MHYF+XBaQpZjp2l6UzUihssM+Ws3uPRiwShIEG+iL6pLDly8ZgUs2YCqK6PpKTOrEM4Q==}
 
   '@xmldom/xmldom@0.8.15':
     resolution: {integrity: sha512-/5NV/vDALVFDXgLmfsy9TRCBlKwO2LNBFzpzvb9iIj+jR+eSc6DLYYvVOdivT/jm7MtU6TebYuRmzEOI7w40UA==}
@@ -959,6 +962,9 @@ packages:
   ansi-styles@4.3.0:
     resolution: {integrity: sha512-zbB9rCJAT1rbjiVDb2hqKFHNYLxgtk8NURxZ3IZwD3F6NtxbXZQCnnSi1Lkx+IDohdPlFp222wVALIheZJQSEg==}
     engines: {node: '>=8'}
+
+  anynum@1.0.1:
+    resolution: {integrity: sha512-N6//FLET/tXYNM/F6ABca1oH6fWB+KlTt909Le28WMDBk8oaT4vY17DCrwg2MvmuqUKt3Ni4N5dGJ/EoBgcO6A==}
 
   argparse@2.0.1:
     resolution: {integrity: sha512-8+9WqebbFzpX9OR+Wa6O29asIogeRMzcGtAINdpMHHyAg10f05aSFVBbcEqGf/PXw1EjAZ+q2/bEBg3DvurK3Q==}
@@ -1325,8 +1331,11 @@ packages:
   fast-deep-equal@3.1.3:
     resolution: {integrity: sha512-f3qQ9oQy9j2AhBe/H9VC91wLmKBCCU/gDOnKNAYG5hswO7BLKj09Hc5HYNz9cGI++xlpDCIgDaitVs03ATR84Q==}
 
-  fast-xml-parser@4.5.7:
-    resolution: {integrity: sha512-a6Qh1RMCNbSrU1+sAyAAZH3rTe+OaWJbNZIq0S+ifZciUUOQtlVxBJwoTUE2bYhysmG/RYyI5WJFIKdBahJdrQ==}
+  fast-xml-builder@1.3.2:
+    resolution: {integrity: sha512-OX91VSlShLPDgRZV7tk/YQ4l8tT75QziF5Ixg8g4PFbCVPjuTWwN+yQfAxLJ0dufJpprdOd6HlM74Jhd39TcBQ==}
+
+  fast-xml-parser@5.12.1:
+    resolution: {integrity: sha512-wR8dO/fx+z8C5exuem1e7BKOWvjsuzvjS/tvA/Xu3Z1zQqJGcXrPzXbcAiaMgp2KjreEROcTkmnnisrcmJ2hYQ==}
     hasBin: true
 
   fdir@6.5.0:
@@ -1508,6 +1517,9 @@ packages:
 
   is-typedarray@1.0.0:
     resolution: {integrity: sha512-cyA56iCMHAh5CdzjJIa4aohJyeO1YbwLi3Jc35MmRU6poroFjIGZzUzupGiRPOjgHg9TLu43xbpwXk523fMxKA==}
+
+  is-unsafe@2.0.3:
+    resolution: {integrity: sha512-ZBllczCCO267vgdFb6Tq3pv+LhHaCiGMdr+ZsuL+OopruAg7S+3ZDs1vD0RPC0uSrkjzbraxaGjtX1YBxjPeFQ==}
 
   is-url@1.2.4:
     resolution: {integrity: sha512-ITvGim8FhRiYe4IQ5uHSkj7pVaPDrCTkNd3yq3cV7iZAcJdHTUMPMEHcqSOy9xZ9qFenQCvi+2wjH9a1nXqHww==}
@@ -1935,6 +1947,10 @@ packages:
   path-browserify@1.0.1:
     resolution: {integrity: sha512-b7uo2UCUOYZcnF/3ID0lulOJi/bafxa1xPe7ZPsammBSpjSWQkjNxlt635YGS2MiR9GjvuXCtz2emr3jbsz98g==}
 
+  path-expression-matcher@1.6.2:
+    resolution: {integrity: sha512-enSlaiat05iasnzmgNxRj8reFdj3puY2QpNgP1aPIaVfT6nn9ICuPoFlKHk8EN22HcwewshO+mN2DGbkCEOtqQ==}
+    engines: {node: '>=14.0.0'}
+
   path-parser@6.1.0:
     resolution: {integrity: sha512-nAB6J73z2rFcQP+870OHhpkHFj5kO4rPLc2Ol4Y3Ale7F6Hk1/cPKp7cQ8RznKF8FOSvu+YR9Xc6Gafk7DlpYA==}
 
@@ -2178,8 +2194,8 @@ packages:
     resolution: {integrity: sha512-vavAMRXOgBVNF6nyEEmL3DBK19iRpDcoIwW+swQ+CbGiu7lju6t+JklA1MHweoWtadgt4ISVUsXLyDq34ddcwA==}
     engines: {node: '>=4'}
 
-  strnum@1.1.2:
-    resolution: {integrity: sha512-vrN+B7DBIoTTZjnPNewwhx6cBA/H+IS7rfW68n7XxC1y7uoiGQBxaKzqucGUgavX15dJgiGztLJ8vxuEzwqBdA==}
+  strnum@2.5.1:
+    resolution: {integrity: sha512-UM4nTLWzQiDBseVxUGxN0wJzIk0UU89Qi7pKXz9qISo+lhviJikTuikBsK/oFRlpvYHvSdz0TVoLyQ+sEpYwxA==}
 
   strtok3@10.3.5:
     resolution: {integrity: sha512-ki4hZQfh5rX0QDLLkOCj+h+CVNkqmp/CMf8v8kZpkNVK6jGQooMytqzLZYUVYIZcFZ6yDB70EfD8POcFXiF5oA==}
@@ -2420,6 +2436,10 @@ packages:
 
   wuzzy@0.1.8:
     resolution: {integrity: sha512-FUzKQepFSTnANsDYwxpIzGJ/dIJaqxuMre6tzzbvWwFAiUHPsI1nVQVCLK4Xqr67KO7oYAK0kaCcI/+WYj/7JA==}
+
+  xml-naming@0.3.1:
+    resolution: {integrity: sha512-EJ9yNAfjrIz2z7chbVlj4CD3HkPxXNPD6U6LzhKEfIFlRmEHtl7CN6C0qdPGL4hplTuj2wePPgIZN8aklE/2Og==}
+    engines: {node: '>=16.0.0'}
 
   y18n@5.0.8:
     resolution: {integrity: sha512-0pfFzegeDWJHJIAmTLRP2DwHjdF5s7jo9tuztdQxAhINCdvS+3nGINqPd00AphqJR/0LhANUS6/+7SCb98YOfA==}
@@ -2741,6 +2761,8 @@ snapshots:
       '@napi-rs/canvas-win32-arm64-msvc': 1.0.10
       '@napi-rs/canvas-win32-x64-msvc': 1.0.10
     optional: true
+
+  '@nodable/entities@3.1.0': {}
 
   '@oxc-project/types@0.152.0': {}
 
@@ -3065,19 +3087,19 @@ snapshots:
       '@babel/runtime': 7.29.7
       global: 4.4.0
 
-  '@webrecorder/wabac@2.27.3(patch_hash=5c55b980171ac7ee2f078b8bc2b6b6bbbe6a8edfdc7c9fe776d603c1c7f66981)':
+  '@webrecorder/wabac@2.27.4(patch_hash=e3d504e78b1fb67b3dc8e90d05cc5df43446c2e9df14ab10d1e7fcd253d9d38f)':
     dependencies:
       '@peculiar/asn1-ecc': 2.10.0
       '@peculiar/asn1-schema': 2.10.0
       '@peculiar/x509': 1.14.3
       '@types/js-levenshtein': 1.1.3
-      '@webrecorder/wombat': 3.10.8(patch_hash=5534f621b95f8a108862d35f729453097c098e4e8e74bde4c4c979e842c5332b)
+      '@webrecorder/wombat': 3.11.0(patch_hash=126241918d1464ff338e947f9553e77423c46172d3592f9f437b9ffe6796f50f)
       acorn: 8.19.0
       auto-js-ipfs: 2.3.0
       base64-js: 1.5.1
       brotli: 1.3.3
       buffer: 6.0.3
-      fast-xml-parser: 4.5.7
+      fast-xml-parser: 5.12.1
       hash-wasm: 4.12.0
       http-status-codes: 2.3.0
       idb: 7.1.1
@@ -3092,7 +3114,7 @@ snapshots:
       stream-browserify: 3.0.0
       warcio: 2.4.12
 
-  '@webrecorder/wombat@3.10.8(patch_hash=5534f621b95f8a108862d35f729453097c098e4e8e74bde4c4c979e842c5332b)':
+  '@webrecorder/wombat@3.11.0(patch_hash=126241918d1464ff338e947f9553e77423c46172d3592f9f437b9ffe6796f50f)':
     dependencies:
       warcio: 2.4.12
 
@@ -3115,6 +3137,8 @@ snapshots:
   ansi-styles@4.3.0:
     dependencies:
       color-convert: 2.0.1
+
+  anynum@1.0.1: {}
 
   argparse@2.0.1: {}
 
@@ -3521,9 +3545,19 @@ snapshots:
 
   fast-deep-equal@3.1.3: {}
 
-  fast-xml-parser@4.5.7:
+  fast-xml-builder@1.3.2:
     dependencies:
-      strnum: 1.1.2
+      path-expression-matcher: 1.6.2
+      xml-naming: 0.3.1
+
+  fast-xml-parser@5.12.1:
+    dependencies:
+      '@nodable/entities': 3.1.0
+      fast-xml-builder: 1.3.2
+      is-unsafe: 2.0.3
+      path-expression-matcher: 1.6.2
+      strnum: 2.5.1
+      xml-naming: 0.3.1
 
   fdir@6.5.0(picomatch@4.0.7):
     optionalDependencies:
@@ -3687,6 +3721,8 @@ snapshots:
       which-typed-array: 1.1.24
 
   is-typedarray@1.0.0: {}
+
+  is-unsafe@2.0.3: {}
 
   is-url@1.2.4: {}
 
@@ -4147,6 +4183,8 @@ snapshots:
 
   path-browserify@1.0.1: {}
 
+  path-expression-matcher@1.6.2: {}
+
   path-parser@6.1.0:
     dependencies:
       search-params: 3.0.0
@@ -4289,7 +4327,7 @@ snapshots:
     dependencies:
       '@fortawesome/fontawesome-free': 5.15.4
       '@shoelace-style/shoelace': 2.15.1(@types/react@19.3.0)
-      '@webrecorder/wabac': 2.27.3(patch_hash=5c55b980171ac7ee2f078b8bc2b6b6bbbe6a8edfdc7c9fe776d603c1c7f66981)
+      '@webrecorder/wabac': 2.27.4(patch_hash=e3d504e78b1fb67b3dc8e90d05cc5df43446c2e9df14ab10d1e7fcd253d9d38f)
       bulma: 0.9.4
       electron-log: 4.4.8
       electron-updater: 6.8.9
@@ -4461,7 +4499,9 @@ snapshots:
 
   strip-bom@3.0.0: {}
 
-  strnum@1.1.2: {}
+  strnum@2.5.1:
+    dependencies:
+      anynum: 1.0.1
 
   strtok3@10.3.5:
     dependencies:
@@ -4666,6 +4706,8 @@ snapshots:
   wuzzy@0.1.8:
     dependencies:
       lodash: 4.18.1
+
+  xml-naming@0.3.1: {}
 
   y18n@5.0.8: {}
 
