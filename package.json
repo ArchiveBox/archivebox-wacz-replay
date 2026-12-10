@@ -51,7 +51,7 @@
     "readable-stream": "^4.7.0",
     "single-file-core": "1.6.24",
     "url": "^0.11.4",
-    "uuid": "^14.0.2",
+    "uuid": "^14.0.3",
     "warcio": "2.4.12"
   },
   "devDependencies": {
