@@ -64,7 +64,7 @@
     "prettier": "^3.9.9",
     "replaywebpage": "2.5.3",
     "typescript": "^5.9.3",
-    "vite": "^8.3.3"
+    "vite": "^8.3.7"
   },
   "license": "AGPL-3.0-or-later",
   "packageManager": "pnpm@10.33.2",
