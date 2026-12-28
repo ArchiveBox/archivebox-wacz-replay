@@ -2,6 +2,11 @@ name: Viewer checks
 on: [push, pull_request]
 permissions:
   contents: read
+env:
+  # Use a separate key pair to identify AWS activity from this repository.
+  AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID_ARCHIVEBOX_WACZ_REPLAY }}
+  AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY_ARCHIVEBOX_WACZ_REPLAY }}
+
 jobs:
   viewer:
     runs-on: ubuntu-latest
