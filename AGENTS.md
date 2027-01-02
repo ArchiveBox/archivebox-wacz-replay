@@ -1,5 +1,7 @@
 # ArchiveBox Replay
 
+Follow the applicable rules in the [ArchiveBox workspace guide](https://github.com/ArchiveBox/monorepo/blob/main/AGENTS.md).
+
 Keep this canonical checkout on `main`. This repository is a standalone view layer:
 no server APIs, extension runtime, acquisition hooks, or sibling checkout paths.
 
